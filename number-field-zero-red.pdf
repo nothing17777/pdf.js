@@ -1,0 +1,36 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields [4 0 R] /DA (/Helv 14 Tf 0 g) /DR << /Font << /Helv 5 0 R >> >> /NeedAppearances true >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 150] /Annots [4 0 R] /Contents 6 0 R /Resources << /Font << /Helv 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (date) /Rect [20 70 220 100] /P 3 0 R /F 4 /AA << /K << /S /JavaScript /JS (AFNumber_Keystroke\(2, 0, 1, 0, "", false\);) >> /F << /S /JavaScript /JS (AFNumber_Format\(2, 0, 1, 0, "", false\);) >> >> >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 71 >>
+stream
+BT /Helv 12 Tf 20 115 Td (Number field, negatives in red. Type 0) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000168 00000 n 
+0000000225 00000 n 
+0000000369 00000 n 
+0000000631 00000 n 
+0000000701 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+822
+%%EOF
